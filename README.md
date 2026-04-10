@@ -328,4 +328,4 @@ A typical `kb compile` on 10 articles costs a few cents. A `kb ask` costs a frac
 
 ---
 
-Built with [Claude](https://claude.ai). Inspired by [this tweet from Andrej Karpathy](https://x.com/karpathy/status/2039805659525644595?s=20)).
+Built with [Claude](https://claude.ai). Inspired by [this tweet](https://x.com/karpathy/status/2039805659525644595?s=20) from Andrej Karpathy
