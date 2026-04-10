@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-knowledge-base"
+version = "0.1.0"
+description = "Build and query a personal knowledge base with LLMs"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13",
+    "anthropic>=0.30",
+    "openai>=1.30",
+    "trafilatura>=1.12",
+    "pypdf>=4.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+kb = "kb.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["kb*"]
